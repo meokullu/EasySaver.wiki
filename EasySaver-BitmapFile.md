@@ -40,5 +40,38 @@ public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileNam
 public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
 ```
 #### SaveSafe()
+```
+public static (bool, Exception?) SaveSafe(Bitmap bitmap)
+```
+```
+public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName)
+```
+```
+public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat)
+```
+```
+public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite = false, bool renameIfExists = true)
+```
 
 #### SaveToFolderSave()
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap)
+```
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName)
+```
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName)
+```
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
+```
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
