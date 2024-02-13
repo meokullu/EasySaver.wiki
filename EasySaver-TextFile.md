@@ -52,24 +52,23 @@ public static (bool, Exception?) SaveSafe(string text, string fileName, NamingFo
 ```
 ```
 public static (bool, Exception?) SaveSafe(string text, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
-
+```
 #### SaveToFolderSafe()
-
 ```
-
-```
-
+public static (bool, Exception?) SaveToFolderSafe(string text)
 ```
 ```
-
+public static (bool, Exception?) SaveToFolderSafe(string text, string folderName)
 ```
 ```
-
+public static (bool, Exception?) SaveToFolderSafe(string text, string folderName, string fileName)
 ```
 ```
-
+public static (bool, Exception?) SaveToFolderSafe(string text, string folderName, string fileName, NamingFormat namingFormat)
 ```
 ```
-
+public static (bool, Exception?) SaveToFolderSafe(string text, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
 ```
-
+```
+public static (bool, Exception?) SaveToFolderSafe(string text, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
