@@ -4,15 +4,41 @@ EasySaver.BitmapFile is a package dependent on EasySaver.Common.
 
 
 ### Listed Methods
+#### Save()
 ```
-Save(Bitmap bitmap, string fileName, NamingFormat namingFormat = NamingFormat.DateTime, bool overwrite = false, bool renameIfExists = true)
-```
-```
-SaveToFolder(Bitmap bitmap, string fileName, string folderName = "Data", NamingFormat namingFormat = NamingFormat.DateTime, bool overwrite = false, bool renameIfExists = true)
+public static bool Save(Bitmap bitmap)
 ```
 ```
-SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat = NamingFormat.DateTime, bool overwrite = false, bool renameIfExists = true)
+public static bool Save(Bitmap bitmap, string fileName)
 ```
 ```
-SaveToFolderSafe(Bitmap bitmap, string fileName, string folderName = "Data", NamingFormat namingFormat = NamingFormat.DateTime, bool overwrite = false, bool renameIfExists = true)
+public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat)
 ```
+```
+public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
+#### SaveToFolder()
+```
+public static bool SaveToFolder(Bitmap bitmap)
+```
+```
+public static bool SaveToFolder(Bitmap bitmap, string folderName)
+```
+```
+public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName)
+```
+```
+public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
+```
+```
+public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
+#### SaveSafe()
+
+#### SaveToFolderSave()
