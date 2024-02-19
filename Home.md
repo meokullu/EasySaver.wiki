@@ -6,17 +6,29 @@ EasySaver is multi-package project to save image files and text files easily wit
 
 ### Common
 #### NamingFormats
-* ```NamingFormat.Custom```
+```
+NamingFormat.Custom
+```
 
-* ```Time```
+```
+Time
+```
 
-* ```DateTime```
+```
+DateTime
+```
 
-* ```Date```
+```
+Date
+```
 
 #### String shortcuts
-* ```TodayString```
-* ```NowString```
+```
+TodayString
+```
+```
+NowString
+```
 
 ### BitmapFile
 * [BitmapFile](https://github.com/meokullu/EasySaver/wiki/EasySaver-BitmapFile)
