@@ -2,76 +2,82 @@ EasySaver.BitmapFile is a package dependent on EasySaver.Common.
 
 ![EasySaver.BitmapFile](https://github.com/meokullu/EasySaver/assets/4971757/4efbbd38-0683-4dba-ac5b-583f5acb1f9a)
 
-
 ### Listed Methods
 #### Save()
+Returns bool as result.
 ```
-public static bool Save(Bitmap bitmap)
-```
-```
-public static bool Save(Bitmap bitmap, string fileName)
+Save(Bitmap bitmap)
 ```
 ```
-public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat)
+Save(Bitmap bitmap, string fileName)
 ```
 ```
-public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
+Save(Bitmap bitmap, string fileName, NamingFormat namingFormat)
 ```
 ```
-public static bool Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
 ```
+```
+Save(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
+
 #### SaveToFolder()
+Returns bool as result.
 ```
-public static bool SaveToFolder(Bitmap bitmap)
-```
-```
-public static bool SaveToFolder(Bitmap bitmap, string folderName)
+SaveToFolder(Bitmap bitmap)
 ```
 ```
-public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName)
+SaveToFolder(Bitmap bitmap, string folderName)
 ```
 ```
-public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
+SaveToFolder(Bitmap bitmap, string folderName, string fileName)
 ```
 ```
-public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
+SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
 ```
 ```
-public static bool SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
 ```
+```
+SaveToFolder(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+```
+
 #### SaveSafe()
+Returns (bool, Exception?) as result. This tuple's first item indicates result of saving as true/false. Exception? can be used to understand the error.
+
 ```
-public static (bool, Exception?) SaveSafe(Bitmap bitmap)
-```
-```
-public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName)
-```
-```
-public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat)
+SaveSafe(Bitmap bitmap)
 ```
 ```
-public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
+SaveSafe(Bitmap bitmap, string fileName)
 ```
 ```
-public static (bool, Exception?) SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite = false, bool renameIfExists = true)
+SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat)
+```
+```
+SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite = false, bool renameIfExists = true)
 ```
 
 #### SaveToFolderSave()
+Returns (bool, Exception?) as result. This tuple's first item indicates result of saving as true/false. Exception? can be used to understand the error.
 ```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap)
-```
-```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName)
+SaveToFolderSafe(Bitmap bitmap)
 ```
 ```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName)
+SaveToFolderSafe(Bitmap bitmap, string folderName)
 ```
 ```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
+SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName)
 ```
 ```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
+SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat)
 ```
 ```
-public static (bool, Exception?) SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
+SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite)
+```
+```
+SaveToFolderSafe(Bitmap bitmap, string folderName, string fileName, NamingFormat namingFormat, bool overwrite, bool renameIfExists)
 ```
