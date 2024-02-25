@@ -7,19 +7,34 @@ EasySaver is multi-package project to save image files and text files easily wit
 ### Common
 #### NamingFormats
 ```
-NamingFormat.Custom
+Custom
+```
+
+> ⚠️ Obsolete now, use LongTime
+```
+⚠️ Time
+```
+
+> ⚠️ Obsolete now, use LongDateTime
+```
+⚠️ DateTime
+```
+
+> ⚠️ Obsolete now, use LongDate
+```
+⚠️ Date
 ```
 
 ```
-Time
+LongTime
 ```
 
 ```
-DateTime
+LongDateTime
 ```
 
 ```
-Date
+LongDate
 ```
 
 #### String shortcuts
