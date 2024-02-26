@@ -37,12 +37,24 @@ LongDateTime
 LongDate
 ```
 
+```
+LShorTime
+```
+
+```
+ShortDateTime
+```
+
+```
+ShortDate
+```
+
 #### String shortcuts
 ```
-TodayString
+LongDayString
 ```
 ```
-NowString
+LongTimeString
 ```
 
 ### BitmapFile
