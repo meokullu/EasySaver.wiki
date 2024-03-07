@@ -38,7 +38,7 @@ LongDate
 ```
 
 ```
-LShorTime
+ShorTime
 ```
 
 ```
