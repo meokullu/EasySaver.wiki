@@ -1,3 +1,5 @@
+EasySaver.TextFile is a package dependent on EasySaver.Common.
+
 ![EasySaver.TextFile](https://github.com/meokullu/EasySaver/assets/4971757/699f58f2-1a90-43f9-b82b-7e6ef85a7cd7)
 
 ### Listed Methods
