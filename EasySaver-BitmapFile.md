@@ -61,7 +61,7 @@ SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwri
 SaveSafe(Bitmap bitmap, string fileName, NamingFormat namingFormat, bool overwrite = false, bool renameIfExists = true);
 ```
 
-#### SaveToFolderSave()
+#### SaveToFolderSafe()
 Returns (bool, Exception?) as result. This tuple's first item indicates result of saving as true/false. Exception? can be used to understand the error.
 ```
 SaveToFolderSafe(Bitmap bitmap);
