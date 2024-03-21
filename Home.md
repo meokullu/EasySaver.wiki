@@ -4,25 +4,9 @@ Welcome to the EasySaver wiki!
 
 EasySaver is multi-package project to save image files and text files easily with different naming formats including custom, date, time and datetime.
 
-### Common
-#### NamingFormats
+### NamingFormats
 ```
 Custom
-```
-
-> ⚠️ Obsolete now, use LongTime
-```
-⚠️ Time
-```
-
-> ⚠️ Obsolete now, use LongDateTime
-```
-⚠️ DateTime
-```
-
-> ⚠️ Obsolete now, use LongDate
-```
-⚠️ Date
 ```
 
 ```
@@ -49,7 +33,7 @@ ShortDateTime
 ShortDate
 ```
 
-#### String shortcuts
+### String shortcuts
 ```
 AppName
 ```
