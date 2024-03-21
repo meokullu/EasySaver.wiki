@@ -51,12 +51,26 @@ ShortDate
 
 #### String shortcuts
 ```
+AppName
+```
+```
+CallerMethodName1-8
+```
+```
 LongDayString
 ```
 ```
 LongTimeString
 ```
-
+```
+ShortDateString
+```
+```
+ShortTimeString
+```
+```
+DesktopPath
+```
 ### BitmapFile
 * [BitmapFile](https://github.com/meokullu/EasySaver/wiki/EasySaver-BitmapFile)
 
