@@ -58,12 +58,18 @@ DesktopPath
 
 ### File listing
 ```
-GetAllFileNames()
+GetAllFileNames(string path, string searchPattern, SearchOption searchOption)
+```
+```
+GetAllFileNames(string[] pathArray, string searchPattern, SearchOption searchOption)
 ```
 
 ### Folder listing
 ```
-GetAllFolderNames()
+GetAllFolderNames(string path, string searchPattern, SearchOption searchOption)
+```
+```
+GetAllFolderNames(string[] pathArray, string searchPattern, SearchOption searchOption)
 ```
 
 ### BitmapFile
