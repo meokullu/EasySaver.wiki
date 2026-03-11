@@ -57,6 +57,7 @@ DesktopPath
 ```
 
 ### File listing
+Returns array of file names.
 ```
 GetAllFileNames(string path, string searchPattern, SearchOption searchOption)
 ```
@@ -65,6 +66,7 @@ GetAllFileNames(string[] pathArray, string searchPattern, SearchOption searchOpt
 ```
 
 ### Folder listing
+Returns array of folder names.
 ```
 GetAllFolderNames(string path, string searchPattern, SearchOption searchOption)
 ```
