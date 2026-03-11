@@ -55,6 +55,17 @@ ShortTimeString
 ```
 DesktopPath
 ```
+
+### File listing
+```
+GetAllFileNames()
+```
+
+### Folder listing
+```
+GetAllFolderNames()
+```
+
 ### BitmapFile
 * [BitmapFile](https://github.com/meokullu/EasySaver/wiki/EasySaver-BitmapFile)
 
